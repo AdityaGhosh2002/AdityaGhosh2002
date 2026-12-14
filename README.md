@@ -24,11 +24,6 @@ Hi, I'm Aditya, a Senior Software Engineer at [Nucleus Software](https://www.nuc
 
 Micro-frontends for mobile, built on [Lynx](https://lynxjs.org). A shell app loads mini-apps at runtime, so each team can build and deploy its own screens without rebuilding the shell.
 
-<p align="center">
-  <a href="https://github.com/AdityaGhosh2002/superapp-demo"><img src="https://raw.githubusercontent.com/AdityaGhosh2002/superapp-demo/main/docs/screenshots/01-home.png" width="250" alt="Home screen of the arcade demo, made of widgets from separate mini-apps"></a>
-  <a href="https://github.com/AdityaGhosh2002/superapp-demo"><img src="https://raw.githubusercontent.com/AdityaGhosh2002/superapp-demo/main/docs/screenshots/02-arcade-snake.png" width="250" alt="Snake running as a mini-app, with a separate on-screen controller"></a>
-  <a href="https://github.com/AdityaGhosh2002/superapp-demo"><img src="https://raw.githubusercontent.com/AdityaGhosh2002/superapp-demo/main/docs/screenshots/06-leaderboard.png" width="250" alt="Leaderboard reading scores from the shared SQL database"></a>
-</p>
 
 - **Isolated mini-apps:** they never import each other, and reach the shell only through a host object limited by declared permissions.
 - **Shared data:** events, shared state, and one SQLite database with live queries. A bridge connects existing Redux or Zustand stores.
